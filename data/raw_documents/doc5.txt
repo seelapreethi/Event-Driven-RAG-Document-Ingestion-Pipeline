@@ -1,0 +1,1 @@
+Docker is a containerization platform that allows developers to package applications and their dependencies into lightweight containers. Containers ensure consistency across development, testing, and production environments. Docker Compose helps manage multi-container applications using a single configuration file.

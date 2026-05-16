@@ -1,0 +1,1 @@
+Cloud computing provides on-demand access to computing resources such as servers, databases, storage, and networking over the internet. Major cloud providers like AWS, Microsoft Azure, and Google Cloud offer scalable infrastructure that helps companies reduce operational costs and improve flexibility in application deployment.

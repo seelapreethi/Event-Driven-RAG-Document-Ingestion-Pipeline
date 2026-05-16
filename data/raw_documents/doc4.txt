@@ -1,0 +1,1 @@
+Cybersecurity focuses on protecting computer systems, networks, and sensitive data from unauthorized access and cyberattacks. Common security threats include phishing, ransomware, malware, and distributed denial-of-service attacks. Organizations implement firewalls, encryption, and intrusion detection systems to improve security.

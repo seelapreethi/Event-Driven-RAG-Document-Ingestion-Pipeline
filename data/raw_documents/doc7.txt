@@ -1,0 +1,1 @@
+Blockchain is a decentralized digital ledger technology that records transactions across multiple computers in a secure and immutable manner. Cryptocurrencies such as Bitcoin and Ethereum are built on blockchain technology. Smart contracts enable automated agreements without requiring intermediaries.

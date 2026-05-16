@@ -1,0 +1,1 @@
+Machine learning is a subset of artificial intelligence that allows computers to learn patterns from data without being explicitly programmed. Supervised learning, unsupervised learning, and reinforcement learning are the three primary categories of machine learning. These techniques are widely used in recommendation systems, fraud detection, and predictive analytics.

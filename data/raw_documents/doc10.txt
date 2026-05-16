@@ -1,0 +1,1 @@
+DevOps is a software development methodology that combines development and operations practices to improve collaboration and automate workflows. Continuous Integration and Continuous Deployment pipelines help organizations release software more frequently and reliably.

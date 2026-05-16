@@ -1,0 +1,78 @@
+version: '3.8'
+
+services:
+
+  rabbitmq:
+    image: rabbitmq:3-management
+
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "--quiet", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  chroma_db:
+    image: ghcr.io/chroma-core/chroma:latest
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - chroma_data:/chroma/data
+
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8000/api/v1/heartbeat"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  producer:
+    build:
+      context: .
+      dockerfile: producer_service/Dockerfile
+
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
+    environment:
+      MESSAGE_QUEUE_HOST: rabbitmq
+      RAW_DOCS_DIR: /app/data/raw_documents
+
+    volumes:
+      - ./data/raw_documents:/app/data/raw_documents
+      - ./logs:/app/logs
+
+  consumer:
+    build:
+      context: .
+      dockerfile: consumer_service/Dockerfile
+
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
+      chroma_db:
+        condition: service_healthy
+
+    environment:
+      MESSAGE_QUEUE_HOST: rabbitmq
+      VECTOR_DB_HOST: chroma_db
+      VECTOR_DB_PORT: 8000
+
+    ports:
+      - "8080:8080"
+
+    volumes:
+      - ./logs:/app/logs
+
+volumes:
+  chroma_data:

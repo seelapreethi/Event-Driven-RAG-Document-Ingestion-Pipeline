@@ -1,0 +1,1 @@
+Quantum computing uses principles of quantum mechanics to perform computations significantly faster than traditional computers for certain complex problems. Quantum bits, known as qubits, can exist in multiple states simultaneously. Researchers believe quantum computing could revolutionize cryptography and scientific simulations.

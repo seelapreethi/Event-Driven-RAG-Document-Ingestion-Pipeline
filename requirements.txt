@@ -1,0 +1,9 @@
+pika
+chromadb
+sentence-transformers
+fastapi
+uvicorn
+requests
+pytest
+watchdog
+python-dotenv

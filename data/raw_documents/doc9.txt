@@ -1,0 +1,1 @@
+Deep learning is a branch of machine learning that uses neural networks with multiple hidden layers to process data. Deep learning models are highly effective for tasks such as image recognition, natural language processing, speech recognition, and autonomous driving systems.
