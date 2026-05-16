@@ -152,10 +152,6 @@ event-driven-rag-pipeline/
 
 ## 1. Clone Repository
 
-git clone https://github.com/your-username/event-driven-rag-pipeline.git
-
-cd event-driven-rag-pipeline
-
 
 ## 2. Configure Environment Variables
 
